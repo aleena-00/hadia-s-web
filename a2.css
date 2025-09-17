@@ -1,0 +1,59 @@
+  body{
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-image: url('n.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  }
+  h2{
+   
+  position: relative;
+  top: -50px;
+  left: -90px;
+  font-size: 24px;
+  color: #81D8D0;
+  font-size:xx-large;
+}
+.ume{
+   position: relative;
+  color: #81D8D0;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: larger;
+left: 10px;
+right: 140px;
+ 
+}
+
+.umaima{
+ position: relative;
+  color: #81D8D0;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: larger;
+  left: 40px;
+}
+.maham{
+ position:relative;
+ color:#81D8D0 ;
+ top:-42px;
+ left:149px;
+  font-size: large;
+}
+.aleena{
+    position: relative;
+     color:#81D8D0;
+     font-size: large;
+  top:-42px;
+ left:190px;
+}
+
+  
